@@ -1,4 +1,4 @@
-# 📖 JavaScript Fundamentals - Code Explanation
+# JavaScript Fundamentals - Code Explanation
 
 เอกสารนี้อธิบายการทำงานของโค้ดในแต่ละ Activity พร้อมแสดงผลลัพธ์
 
@@ -35,10 +35,10 @@ console.log("Info:", student.getInfo());
 console.log("Courses:", student.courses.join(", "));
 ```
 
-#### ผลลัพธ์
+#### ผลลัพธ์ที่ได้
 
 ```
-=== Challenge: Person Object ===
+--- Challenge: Person Object ---
 Student object:
 {
   firstName: 'Alice',
@@ -98,10 +98,10 @@ console.log("Email:", newUser.email);
 console.log("Full name:", newUser.getFullName());
 ```
 
-#### ผลลัพธ์
+#### ผลลัพธ์ที่ได้
 
 ```
-Returning Objects:
+---Returning Objects---
 {
   firstName: 'John',
   lastName: 'Doe',
@@ -149,10 +149,10 @@ console.log("Doubled:", doubled);
 console.log("Squared:", squared);
 ```
 
-#### ผลลัพธ์
+#### ผลลัพธ์ที่ได้
 
 ```
-Callback Function:
+---Callback Function---
 Original: [ 1, 2, 3, 4, 5 ]
 Doubled: [ 2, 4, 6, 8, 10 ]
 Squared: [ 1, 4, 9, 16, 25 ]
@@ -289,7 +289,7 @@ console.log("Valid user:", validateRegistration(validUser));
 console.log("Invalid user:", validateRegistration(invalidUser));
 ```
 
-#### ผลลัพธ์
+#### ผลลัพธ์ที่ได้
 
 ```
 Form Validation:
@@ -344,7 +344,7 @@ const average = numbers2.reduce((sum, n) => sum + n, 0) / numbers2.length;
 console.log("Average:", average);
 ```
 
-#### ผลลัพธ์
+#### ผลลัพธ์ที่ได้
 
 ```
 Method chaining:
@@ -420,7 +420,7 @@ console.log("Summary (sorted):");
 summary.forEach((s) => console.log(` ${s.name}: ${s.score} (${s.grade})`));
 ```
 
-#### ผลลัพธ์
+#### ผลลัพธ์ที่ได้
 
 ```
 Challenge: Student Analysis
