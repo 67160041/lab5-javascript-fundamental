@@ -57,14 +57,29 @@ Courses: HTML, CSS, JavaScript
 
 #### อธิบายการทำงาน
 
-| ขั้นตอน              | คำอธิบาย                                                                                  |
-| -------------------- | ----------------------------------------------------------------------------------------- |
-| **สร้าง Object**     | ใช้ `const student = {...}` เพื่อสร้าง object ที่เก็บข้อมูลนักศึกษา                       |
-| **Properties**       | เก็บข้อมูล `firstName`, `lastName`, `age`, `gpa`, `courses` (array), `isActive` (boolean) |
-| **Methods**          | `getFullName()` และ `getInfo()` เป็น function ภายใน object                                |
-| **this keyword**     | ใช้ `this` เพื่ออ้างถึง object ปัจจุบัน เช่น `this.firstName` หมายถึง `student.firstName` |
-| **Template Literal** | ใช้ `` `${...}` `` เพื่อแทรกค่าตัวแปรลงใน string                                          |
-| **Array.join()**     | `courses.join(", ")` รวม array เป็น string โดยคั่นด้วย ", "                               |
+1. สร้าง object student
+
+- เก็บข้อมูลนักเรียน เช่น ชื่อ อายุ GPA รายวิชา และสถานะ
+
+2. สร้าง method
+
+- getFullName() → รวมชื่อและนามสกุล
+- getInfo() → เรียก getFullName() แล้วแสดงข้อมูลทั้งหมด
+
+3. ใช้ this
+
+- this อ้างถึง object student
+- เช่น this.firstName = student.firstName
+
+4. แสดงผล
+
+   -console.log(student) → แสดง object ทั้งหมด
+   -student.getFullName() → ได้ "Alice Smith"
+   -student.getInfo() → ได้ข้อมูลนักเรียนแบบข้อความ
+
+5. จัดรูปแบบ Array
+
+- courses.join(", ") รวมรายวิชาเป็นข้อความเดียว|
 
 ---
 
